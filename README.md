@@ -1,6 +1,6 @@
 # Hi there, I'm Zahra 👋
 
-🎓 **Computer Science Student** & Aspiring **Frontend Developer**
+🎓 **Computer Engineering Student** & Aspiring **Frontend Developer**
 
 - 🔭 Currently building responsive web projects on **Frontend Mentor**
 - 🌱 Learning **HTML5, CSS3, Flexbox & Web Architecture**
