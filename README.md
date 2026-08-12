@@ -3,7 +3,7 @@
 🎓 **Computer Engineering Student** & Aspiring **Frontend Developer**
 
 - 🔭 Currently building responsive web projects on **Frontend Mentor**
-- 🌱 Learning **HTML5, CSS3, Flexbox & Web Architecture**
+- 🌱 Learning **HTML5, CSS3 & Web Architecture**
 - 💻 Practicing modern web standards and clean coding
 - 🎯 Goal: Mastering Frontend Engineering
 
