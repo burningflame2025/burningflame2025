@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Zahra 👋
 
-<!--
-**burningflame2025/burningflame2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student** & Aspiring **Frontend Developer**
 
-Here are some ideas to get you started:
+- 🔭 Currently building responsive web projects on **Frontend Mentor**
+- 🌱 Learning **HTML5, CSS3, Flexbox & Web Architecture**
+- 💻 Practicing modern web standards and clean coding
+- 🎯 Goal: Mastering Frontend Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+---
+
+📫 Connect with me on [Frontend Mentor](https://www.frontendmentor.io/profile/burningflame2025)
