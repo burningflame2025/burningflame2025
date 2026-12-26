@@ -29,16 +29,6 @@
 
 </div>
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=burningflame2025&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=burningflame2025&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ## 🚀 What I'm Working On
 
 - Strengthening my JavaScript fundamentals.
